@@ -680,7 +680,25 @@
         "quadrant-chart": 69,
         "personal-config-sync": 43
       }
+    },
+    {
+      "date": "2026-12-04",
+      "total": 9958,
+      "plugins": {
+        "md-to-html-effect": 2645,
+        "html-effectiveness": 2558,
+        "html-to-md-effect": 1550,
+        "vault-agent": 1346,
+        "nextcloud-sync-yanc": 748,
+        "joplin-server-sync": 490,
+        "clear-unused-attachments": 161,
+        "vault-force-sync": 129,
+        "theme-view-studio": 123,
+        "embed-link-converter": 91,
+        "quadrant-chart": 71,
+        "personal-config-sync": 46
+      }
     }
   ],
-  "updated": "2026-12-03T06:26:59+08:00"
+  "updated": "2026-12-04T09:47:27+08:00"
 }
