@@ -21,57 +21,58 @@
 <line x1="88" y1="78.0" x2="924" y2="78.0" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="4 4"/>
 <text x="76" y="82.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">12,500</text>
 <line x1="88" y1="336" x2="924" y2="336" stroke="#9ca3af" stroke-width="1"/>
-<path d="M 88.0 336.0 L 88.0 213.6 L 107.9 183.9 L 127.8 181.2 L 147.7 186.0 L 167.6 176.2 L 187.5 173.7 L 207.4 171.9 L 227.3 169.8 L 247.2 167.9 L 267.1 166.1 L 287.0 164.2 L 307.0 163.0 L 326.9 162.0 L 346.8 160.6 L 366.7 159.1 L 386.6 157.9 L 406.5 156.7 L 426.4 155.2 L 446.3 153.9 L 466.2 152.6 L 486.1 151.3 L 506.0 150.4 L 525.9 149.0 L 545.8 147.8 L 565.7 146.6 L 585.6 145.7 L 605.5 144.6 L 625.4 143.7 L 645.3 142.6 L 665.2 141.8 L 685.1 141.1 L 705.0 140.0 L 725.0 138.6 L 744.9 137.3 L 764.8 136.3 L 784.7 135.1 L 804.6 133.8 L 824.5 132.5 L 844.4 130.5 L 864.3 129.3 L 884.2 128.3 L 904.1 127.4 L 924.0 126.4 L 924.0 336.0 Z" fill="url(#area)"/>
-<polyline points="88.0,213.6 107.9,183.9 127.8,181.2 147.7,186.0 167.6,176.2 187.5,173.7 207.4,171.9 227.3,169.8 247.2,167.9 267.1,166.1 287.0,164.2 307.0,163.0 326.9,162.0 346.8,160.6 366.7,159.1 386.6,157.9 406.5,156.7 426.4,155.2 446.3,153.9 466.2,152.6 486.1,151.3 506.0,150.4 525.9,149.0 545.8,147.8 565.7,146.6 585.6,145.7 605.5,144.6 625.4,143.7 645.3,142.6 665.2,141.8 685.1,141.1 705.0,140.0 725.0,138.6 744.9,137.3 764.8,136.3 784.7,135.1 804.6,133.8 824.5,132.5 844.4,130.5 864.3,129.3 884.2,128.3 904.1,127.4 924.0,126.4" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 88.0 336.0 L 88.0 213.6 L 107.4 183.9 L 126.9 181.2 L 146.3 186.0 L 165.8 176.2 L 185.2 173.7 L 204.7 171.9 L 224.1 169.8 L 243.5 167.9 L 263.0 166.1 L 282.4 164.2 L 301.9 163.0 L 321.3 162.0 L 340.7 160.6 L 360.2 159.1 L 379.6 157.9 L 399.1 156.7 L 418.5 155.2 L 438.0 153.9 L 457.4 152.6 L 476.8 151.3 L 496.3 150.4 L 515.7 149.0 L 535.2 147.8 L 554.6 146.6 L 574.0 145.7 L 593.5 144.6 L 612.9 143.7 L 632.4 142.6 L 651.8 141.8 L 671.3 141.1 L 690.7 140.0 L 710.1 138.6 L 729.6 137.3 L 749.0 136.3 L 768.5 135.1 L 787.9 133.8 L 807.3 132.5 L 826.8 130.5 L 846.2 129.3 L 865.7 128.3 L 885.1 127.4 L 904.6 126.4 L 924.0 125.1 L 924.0 336.0 Z" fill="url(#area)"/>
+<polyline points="88.0,213.6 107.4,183.9 126.9,181.2 146.3,186.0 165.8,176.2 185.2,173.7 204.7,171.9 224.1,169.8 243.5,167.9 263.0,166.1 282.4,164.2 301.9,163.0 321.3,162.0 340.7,160.6 360.2,159.1 379.6,157.9 399.1,156.7 418.5,155.2 438.0,153.9 457.4,152.6 476.8,151.3 496.3,150.4 515.7,149.0 535.2,147.8 554.6,146.6 574.0,145.7 593.5,144.6 612.9,143.7 632.4,142.6 651.8,141.8 671.3,141.1 690.7,140.0 710.1,138.6 729.6,137.3 749.0,136.3 768.5,135.1 787.9,133.8 807.3,132.5 826.8,130.5 846.2,129.3 865.7,128.3 885.1,127.4 904.6,126.4 924.0,125.1" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="88.0" cy="213.6" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="107.9" cy="183.9" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="127.8" cy="181.2" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="147.7" cy="186.0" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="167.6" cy="176.2" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="187.5" cy="173.7" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="207.4" cy="171.9" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="227.3" cy="169.8" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="247.2" cy="167.9" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="267.1" cy="166.1" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="287.0" cy="164.2" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="307.0" cy="163.0" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="326.9" cy="162.0" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="346.8" cy="160.6" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="366.7" cy="159.1" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="386.6" cy="157.9" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="406.5" cy="156.7" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="426.4" cy="155.2" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="446.3" cy="153.9" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="466.2" cy="152.6" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="486.1" cy="151.3" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="506.0" cy="150.4" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="525.9" cy="149.0" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="545.8" cy="147.8" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="565.7" cy="146.6" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="585.6" cy="145.7" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="605.5" cy="144.6" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="625.4" cy="143.7" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="645.3" cy="142.6" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="665.2" cy="141.8" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="685.1" cy="141.1" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="705.0" cy="140.0" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="725.0" cy="138.6" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="744.9" cy="137.3" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="764.8" cy="136.3" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="784.7" cy="135.1" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="804.6" cy="133.8" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="824.5" cy="132.5" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="844.4" cy="130.5" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="864.3" cy="129.3" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="884.2" cy="128.3" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="904.1" cy="127.4" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<circle cx="924.0" cy="126.4" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
-<text x="924.0" y="112.4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#5b21b6">10,153</text>
+<circle cx="107.4" cy="183.9" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="126.9" cy="181.2" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="146.3" cy="186.0" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="165.8" cy="176.2" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="185.2" cy="173.7" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="204.7" cy="171.9" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="224.1" cy="169.8" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="243.5" cy="167.9" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="263.0" cy="166.1" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="282.4" cy="164.2" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="301.9" cy="163.0" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="321.3" cy="162.0" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="340.7" cy="160.6" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="360.2" cy="159.1" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="379.6" cy="157.9" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="399.1" cy="156.7" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="418.5" cy="155.2" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="438.0" cy="153.9" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="457.4" cy="152.6" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="476.8" cy="151.3" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="496.3" cy="150.4" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="515.7" cy="149.0" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="535.2" cy="147.8" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="554.6" cy="146.6" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="574.0" cy="145.7" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="593.5" cy="144.6" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="612.9" cy="143.7" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="632.4" cy="142.6" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="651.8" cy="141.8" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="671.3" cy="141.1" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="690.7" cy="140.0" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="710.1" cy="138.6" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="729.6" cy="137.3" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="749.0" cy="136.3" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="768.5" cy="135.1" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="787.9" cy="133.8" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="807.3" cy="132.5" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="826.8" cy="130.5" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="846.2" cy="129.3" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="865.7" cy="128.3" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="885.1" cy="127.4" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="904.6" cy="126.4" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<circle cx="924.0" cy="125.1" r="4.5" fill="#7c3aed" stroke="#ffffff" stroke-width="2"/>
+<text x="924.0" y="111.1" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#5b21b6">10,216</text>
 <text x="88.0" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">10-20</text>
-<text x="247.2" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">11-03</text>
-<text x="426.4" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">11-12</text>
-<text x="585.6" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">11-20</text>
-<text x="764.8" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">11-29</text>
-<text x="924.0" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">12-08</text>
-<text x="88" y="382" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9ca3af">截至 2026-12-08 · 共 12 个已发布插件</text>
+<text x="263.0" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">11-04</text>
+<text x="418.5" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">11-12</text>
+<text x="593.5" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">11-21</text>
+<text x="749.0" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">11-29</text>
+<text x="924.0" y="362" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">12-09</text>
+<text x="88" y="382" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9ca3af">截至 2026-12-09 · 共 12 个已发布插件</text>
 </svg>
