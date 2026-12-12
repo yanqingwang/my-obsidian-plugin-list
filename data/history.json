@@ -809,22 +809,22 @@
     },
     {
       "date": "2026-12-12",
-      "total": 10303,
+      "total": 10338,
       "plugins": {
-        "html-effectiveness": 2688,
-        "md-to-html-effect": 2658,
-        "html-to-md-effect": 1565,
-        "vault-agent": 1442,
+        "html-effectiveness": 2695,
+        "md-to-html-effect": 2660,
+        "html-to-md-effect": 1569,
+        "vault-agent": 1450,
         "nextcloud-sync-yanc": 758,
-        "joplin-server-sync": 517,
-        "clear-unused-attachments": 186,
-        "vault-force-sync": 134,
+        "joplin-server-sync": 522,
+        "clear-unused-attachments": 192,
+        "vault-force-sync": 135,
         "theme-view-studio": 130,
-        "embed-link-converter": 101,
+        "embed-link-converter": 103,
         "quadrant-chart": 75,
         "personal-config-sync": 49
       }
     }
   ],
-  "updated": "2026-12-12T00:07:23+08:00"
+  "updated": "2026-12-12T23:24:02+08:00"
 }
