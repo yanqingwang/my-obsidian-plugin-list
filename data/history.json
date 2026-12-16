@@ -865,23 +865,23 @@
     },
     {
       "date": "2026-12-16",
-      "total": 10470,
+      "total": 10522,
       "plugins": {
-        "html-effectiveness": 2742,
-        "md-to-html-effect": 2662,
-        "html-to-md-effect": 1571,
-        "vault-agent": 1479,
-        "nextcloud-sync-yanc": 761,
-        "joplin-server-sync": 527,
-        "clear-unused-attachments": 204,
+        "html-effectiveness": 2760,
+        "md-to-html-effect": 2666,
+        "html-to-md-effect": 1574,
+        "vault-agent": 1490,
+        "nextcloud-sync-yanc": 763,
+        "joplin-server-sync": 529,
+        "clear-unused-attachments": 206,
         "vault-force-sync": 135,
-        "theme-view-studio": 133,
-        "embed-link-converter": 108,
-        "quadrant-chart": 75,
-        "personal-config-sync": 52,
-        "deepseek-scribe": 21
+        "theme-view-studio": 134,
+        "embed-link-converter": 111,
+        "quadrant-chart": 76,
+        "personal-config-sync": 53,
+        "deepseek-scribe": 25
       }
     }
   ],
-  "updated": "2026-12-16T04:02:06+08:00"
+  "updated": "2026-12-16T20:06:52+08:00"
 }
