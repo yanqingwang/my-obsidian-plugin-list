@@ -1014,7 +1014,26 @@
         "personal-config-sync": 55,
         "deepseek-scribe": 38
       }
+    },
+    {
+      "date": "2026-12-24",
+      "total": 10940,
+      "plugins": {
+        "html-effectiveness": 2902,
+        "md-to-html-effect": 2683,
+        "html-to-md-effect": 1604,
+        "vault-agent": 1599,
+        "nextcloud-sync-yanc": 769,
+        "joplin-server-sync": 568,
+        "clear-unused-attachments": 234,
+        "theme-view-studio": 149,
+        "vault-force-sync": 139,
+        "embed-link-converter": 118,
+        "quadrant-chart": 81,
+        "personal-config-sync": 55,
+        "deepseek-scribe": 39
+      }
     }
   ],
-  "updated": "2026-12-23T14:55:03+08:00"
+  "updated": "2026-12-24T15:06:13+08:00"
 }
