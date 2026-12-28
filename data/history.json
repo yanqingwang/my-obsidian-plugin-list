@@ -1090,7 +1090,26 @@
         "personal-config-sync": 55,
         "deepseek-scribe": 42
       }
+    },
+    {
+      "date": "2026-12-28",
+      "total": 11126,
+      "plugins": {
+        "html-effectiveness": 2964,
+        "md-to-html-effect": 2684,
+        "vault-agent": 1657,
+        "html-to-md-effect": 1605,
+        "nextcloud-sync-yanc": 771,
+        "joplin-server-sync": 599,
+        "clear-unused-attachments": 243,
+        "theme-view-studio": 153,
+        "vault-force-sync": 140,
+        "embed-link-converter": 125,
+        "quadrant-chart": 81,
+        "personal-config-sync": 55,
+        "deepseek-scribe": 49
+      }
     }
   ],
-  "updated": "2026-12-27T14:53:37+08:00"
+  "updated": "2026-12-28T15:47:41+08:00"
 }
